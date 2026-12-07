@@ -1,5 +1,5 @@
 # Awesome Volume Booster Extensions
-
+![Volume booster extensions](volume-booster.png)
 A curated list of free browser extensions and built-in tools that boost audio volume beyond the normal 100% limit, for Chrome, Edge, Opera, and Firefox.
 
 Browsers cap each tab's audio at 100%. These tools use the Web Audio API to add extra gain per tab, which helps with quiet videos, soft online calls, and weak laptop speakers.
